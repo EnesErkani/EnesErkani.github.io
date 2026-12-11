@@ -1,0 +1,274 @@
+/* Renkler MazeBall'dan geliyor: taş zemin, taş parçalar, lav turuncusu */
+:root {
+    --stone: #E6E8E1;     /* sayfa zemini */
+    --tile: #CFD3C7;      /* yol parçası */
+    --groove: #A4AA9A;    /* boş kanal */
+    --ink: #1B2230;       /* yazı */
+    --muted: #586070;     /* ikincil yazı */
+    --lava: #D9480F;      /* dolu kanal, vurgu */
+    --font: "Bricolage Grotesque", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--stone);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 1.125rem;
+    line-height: 1.55;
+}
+
+a { color: inherit; }
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--lava);
+    outline-offset: 3px;
+}
+
+h1, h2, h3 { line-height: 1.05; margin: 0; }
+
+/* ---------- Giriş ---------- */
+.hero {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: clamp(3rem, 8vw, 6.5rem) 1.5rem clamp(3rem, 7vw, 5.5rem);
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 3rem;
+    align-items: center;
+}
+
+h1 {
+    font-size: clamp(3.25rem, 9vw, 6.75rem);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    font-variation-settings: "opsz" 96;
+}
+
+.lead {
+    max-width: 40ch;
+    font-size: clamp(1.2rem, 2.2vw, 1.45rem);
+    margin: 1.5rem 0 2rem;
+}
+
+.hero-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.75rem;
+    font-weight: 600;
+}
+
+.hero-links a {
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+}
+
+.hero-links a:hover { color: var(--lava); }
+
+/* ---------- Bulmaca ---------- */
+.puzzle-wrap { width: fit-content; max-width: 100%; }
+
+.puzzle {
+    width: fit-content;
+    position: relative;
+    --size: clamp(48px, 13vw, 72px);
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(6, var(--size));
+    grid-template-rows: repeat(3, var(--size));
+    gap: 0;
+}
+
+.tile {
+    width: var(--size);
+    height: var(--size);
+    padding: 0;
+    border: 0;
+    background: var(--tile);
+    box-shadow: inset 0 0 0 1px rgba(27, 34, 48, 0.12);
+    cursor: pointer;
+}
+
+.tile svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    transition: transform 180ms ease-out;
+}
+
+.tile path {
+    fill: none;
+    stroke: var(--groove);
+    stroke-width: 30;
+    stroke-linejoin: round;
+    transition: stroke 200ms;
+}
+
+.tile.flow path { stroke: var(--lava); }
+
+.tile:hover { background: #C4C9BB; }
+
+/* Giriş ve çıkış işaretleri, 2. satırın ortasında */
+.port {
+    position: absolute;
+    top: calc(var(--size) * 1.5);
+    width: 14px;
+    height: 30px;
+    transform: translateY(-50%);
+    background: var(--lava);
+}
+
+.port-in  { left: -14px; border-radius: 15px 0 0 15px; }
+.port-out { right: -14px; border-radius: 0 15px 15px 0; background: var(--groove); transition: background 200ms; }
+.port-out.on { background: var(--lava); }
+
+.puzzle-note {
+    color: var(--muted);
+    font-size: 1rem;
+    margin: 1rem 0 0;
+    min-height: 3em;
+}
+
+.puzzle-note a { color: var(--lava); font-weight: 600; }
+
+/* ---------- Bölümler ---------- */
+main {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+h2 {
+    font-size: clamp(2rem, 4.5vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 2rem;
+}
+
+/* ---------- Projeler ---------- */
+.projects { padding: 2rem 0 4rem; }
+
+.project {
+    display: grid;
+    grid-template-columns: 5fr 6fr;
+    gap: clamp(1.5rem, 4vw, 3.5rem);
+    padding: 2.5rem 0;
+    border-top: 2px solid var(--ink);
+}
+
+.project-shot {
+    display: block;
+    align-self: start;
+    background: var(--tile);
+}
+
+.project-shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+}
+
+h3 {
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    margin-bottom: 1rem;
+}
+
+.project-body p { max-width: 60ch; margin: 0 0 0.9rem; }
+
+.project-body code {
+    font-family: inherit;
+    font-weight: 600;
+}
+
+.tech {
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.15rem;
+    background: var(--ink);
+    color: var(--stone);
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    border: 2px solid var(--ink);
+}
+
+.btn:hover { background: var(--lava); border-color: var(--lava); }
+
+.btn-quiet { background: transparent; color: var(--ink); }
+.btn-quiet:hover { background: transparent; color: var(--lava); border-color: var(--lava); }
+
+/* ---------- Teknolojiler ---------- */
+.skills { padding: 1rem 0 4rem; }
+
+.skills dl {
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem 2rem;
+}
+
+.skills dt { font-weight: 600; margin-bottom: 0.25rem; }
+.skills dd { margin: 0; color: var(--muted); }
+
+/* ---------- İletişim ---------- */
+.contact {
+    padding: 3rem 0 5rem;
+    border-top: 2px solid var(--ink);
+}
+
+.contact p { max-width: 50ch; margin: 0 0 1.25rem; }
+
+.contact-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+    font-weight: 600;
+}
+
+.contact-list li + li { margin-top: 0.4rem; }
+.contact-list a { text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.contact-list a:hover { color: var(--lava); }
+
+.site-footer {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.site-footer p { margin: 0; }
+
+/* ---------- Mobil ---------- */
+@media (max-width: 820px) {
+    .hero { grid-template-columns: 1fr; gap: 2.5rem; }
+    .puzzle-wrap { margin: 0 auto; }
+    .project { grid-template-columns: 1fr; }
+    .skills dl { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tile svg, .tile path, .port-out { transition: none; }
+}

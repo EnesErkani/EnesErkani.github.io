@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enes Erkani</title>
+    <meta name="description" content="Enes Erkani - Bursa Teknik Üniversitesi bilgisayar mühendisliği 3. sınıf öğrencisi. Tarayıcı oyunları, PHP ile web uygulamaları ve gömülü sistemler.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-text">
+        <h1>Enes Erkani</h1>
+        <p class="lead">Bursa Teknik Üniversitesi'nde bilgisayar mühendisliği 3. sınıf öğrencisiyim. Tarayıcıda çalışan oyunlar ve PHP ile veritabanı kullanan web uygulamaları yapıyorum, STM32 ile gömülü sistemleri de öğreniyorum.</p>
+        <nav class="hero-links" aria-label="Bağlantılar">
+            <a href="#projeler">Projeler</a>
+            <a href="#iletisim">İletişim</a>
+            <a href="https://github.com/EnesErkani">GitHub</a>
+            <a href="https://www.linkedin.com/in/enes-erkani-4b7088360/">LinkedIn</a>
+        </nav>
+    </div>
+
+    <!-- MazeBall oyunundaki mekaniğin küçük bir versiyonu: taşları döndürüp yolu tamamla -->
+    <div class="puzzle-wrap">
+        <div class="puzzle">
+            <span class="port port-in" aria-hidden="true"></span>
+            <div class="board" id="board" role="group" aria-label="Döndürülebilir yol parçaları"></div>
+            <span class="port port-out" id="portOut" aria-hidden="true"></span>
+        </div>
+        <p class="puzzle-note" id="puzzleNote" aria-live="polite">Taşlara tıklayıp döndür, soldaki girişi sağdaki çıkışa bağla.</p>
+    </div>
+</header>
+
+<main>
+    <section id="projeler" class="projects" aria-labelledby="projeler-baslik">
+        <h2 id="projeler-baslik">Projeler</h2>
+
+        <article class="project">
+            <a class="project-shot" href="https://eneserkani.github.io/Game/">
+                <img src="img/mazeball.jpg" alt="MazeBall oyununun birinci bölümü: lav zemin üzerinde taş yol parçaları" width="960" height="680" loading="lazy">
+            </a>
+            <div class="project-body">
+                <h3>MazeBall</h3>
+                <p>Taş parçaları döndürüp topu lavın üstünden çıkışa ulaştırdığın bir bulmaca oyunu. Dokuz bölüm var, her birinde süre ve hamle sınırı bulunuyor.</p>
+                <p>Yolun bağlı olup olmadığını derinlik öncelikli arama (DFS) ile kontrol ediyor. Oyun mantığı, çizim, ses ve kontrol ayrı sınıflarda duruyor.</p>
+                <p class="tech">JavaScript, Canvas API, HTML, CSS</p>
+                <div class="project-links">
+                    <a class="btn" href="https://eneserkani.github.io/Game/">Oyunu oyna</a>
+                    <a class="btn btn-quiet" href="https://github.com/EnesErkani/Game">Kaynak kodu</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project">
+            <a class="project-shot" href="https://youtu.be/iHOZfFrCkhU">
+                <img src="img/arac-sistemi.jpg" alt="Araç ilan sisteminin filtreleme paneli ve ilan listesi" width="960" height="720" loading="lazy">
+            </a>
+            <div class="project-body">
+                <h3>Araç İlan Sistemi</h3>
+                <p>Kullanıcıların araç ilanı verip düzenleyebildiği, tüm ilanları fiyat, şehir, yakıt, vites ve kasa tipine göre filtreleyebildiği bir web uygulaması.</p>
+                <p>Şifreler <code>password_hash</code> ile saklanıyor, tüm sorgular PDO ile parametreli çalışıyor. 81 il ayrı bir tabloda tutuluyor ve ilanlara foreign key ile bağlanıyor.</p>
+                <p class="tech">PHP 8 (OOP), MySQL, PDO, Bootstrap 5</p>
+                <div class="project-links">
+                    <a class="btn" href="https://youtu.be/iHOZfFrCkhU">Tanıtım videosu</a>
+                    <a class="btn btn-quiet" href="https://github.com/EnesErkani/Arac-Sistemi-PHP-Proje">Kaynak kodu</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project">
+            <a class="project-shot" href="https://eneserkani.github.io/detkon-moda/">
+                <img src="img/detkon-moda.jpg" alt="Detkon Moda web sitesinin ana sayfası" width="960" height="720" loading="lazy">
+            </a>
+            <div class="project-body">
+                <h3>Detkon Moda</h3>
+                <p>Konya Çumra'daki Detkon Moda giyim mağazası için yaptığım ilk web sitesi. Erkek, kadın ve çocuk ürünleri için ayrı sayfalar ve mağaza bilgileri içeriyor.</p>
+                <p class="tech">HTML, CSS</p>
+                <div class="project-links">
+                    <a class="btn" href="https://eneserkani.github.io/detkon-moda/">Siteyi aç</a>
+                    <a class="btn btn-quiet" href="https://github.com/EnesErkani/detkon-moda">Kaynak kodu</a>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <section class="skills" aria-labelledby="beceriler-baslik">
+        <h2 id="beceriler-baslik">Kullandığım teknolojiler</h2>
+        <dl>
+            <div><dt>Projelerde kullandıklarım</dt><dd>JavaScript, PHP, SQL, HTML, CSS</dd></div>
+            <div><dt>Temel düzeyde</dt><dd>C, Java, Python</dd></div>
+            <div><dt>Gömülü sistemler</dt><dd>STM32 (temel düzeyde)</dd></div>
+            <div><dt>Veritabanı</dt><dd>MySQL, PDO</dd></div>
+            <div><dt>Araçlar</dt><dd>Git ve GitHub, Bootstrap, XAMPP</dd></div>
+            <div><dt>Yabancı dil</dt><dd>İngilizce (B1)</dd></div>
+        </dl>
+    </section>
+
+    <section id="iletisim" class="contact" aria-labelledby="iletisim-baslik">
+        <h2 id="iletisim-baslik">İletişim</h2>
+        <p>Projelerim hakkında konuşmak ya da staj ve iş fırsatları için bana ulaşabilirsin.</p>
+        <ul class="contact-list">
+            <li><a href="mailto:enes_erkani@outlook.com">enes_erkani@outlook.com</a></li>
+            <li><a href="https://www.linkedin.com/in/enes-erkani-4b7088360/">LinkedIn</a></li>
+            <li><a href="https://github.com/EnesErkani">GitHub</a></li>
+        </ul>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Enes Erkani</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
