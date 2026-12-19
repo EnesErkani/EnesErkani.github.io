@@ -218,6 +218,32 @@ h3 {
 .btn-quiet { background: transparent; color: var(--ink); }
 .btn-quiet:hover { background: transparent; color: var(--lava); border-color: var(--lava); }
 
+/* Ekip projesi gibi kısa etiketler */
+.project-body .meta {
+    color: var(--lava);
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 0.6rem;
+}
+
+/* Küçük projeler için kısa liste */
+.other {
+    padding: 2rem 0 0;
+    border-top: 2px solid var(--ink);
+}
+
+.other-title {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.other p { max-width: 70ch; margin: 0; }
+.other a { font-weight: 600; text-underline-offset: 4px; }
+.other a:hover { color: var(--lava); }
+.other .quiet-link { color: var(--muted); font-weight: 400; margin-left: 0.35rem; }
+
 /* ---------- Teknolojiler ---------- */
 .skills { padding: 1rem 0 4rem; }
 

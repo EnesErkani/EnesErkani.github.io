@@ -8,6 +8,6 @@ Giriş bölümündeki bulmaca, [MazeBall](https://github.com/EnesErkani/Game) oy
 - `index.html` - sayfa içeriği
 - `style.css` - tasarım (mobil uyumlu)
 - `script.js` - bulmaca
-- `img/` - proje ekran görüntüleri
+- `img/` - proje ekran görüntüleri ve paylaşım önizlemesi (`og.jpg`)
 
 Kütüphane kullanılmadı: sadece HTML, CSS ve JavaScript.

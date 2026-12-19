@@ -4,7 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Enes Erkani</title>
-    <meta name="description" content="Enes Erkani - Bursa Teknik Üniversitesi bilgisayar mühendisliği 3. sınıf öğrencisi. Tarayıcı oyunları, PHP ile web uygulamaları ve gömülü sistemler.">
+    <meta name="description" content="Enes Erkani - Bursa Teknik Üniversitesi bilgisayar mühendisliği 3. sınıf öğrencisi. Python ile graf ve algoritma projeleri, Linux kabuk programlama, web uygulamaları, tarayıcı oyunları ve siber güvenlik.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://eneserkani.github.io/">
+    <meta property="og:title" content="Enes Erkani">
+    <meta property="og:description" content="Bilgisayar mühendisliği öğrencisi. Projelerim: graf tabanlı akademik ağ, Linux yedekleme aracı, algoritma analizi, güvenlik değerlendirmesi, tarayıcı oyunu ve web uygulamaları.">
+    <meta property="og:image" content="https://eneserkani.github.io/img/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23CFD3C7'/%3E%3Cpath d='M50 0 V50 H100' fill='none' stroke='%23D9480F' stroke-width='30' stroke-linejoin='round'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
@@ -15,7 +24,7 @@
 <header class="hero">
     <div class="hero-text">
         <h1>Enes Erkani</h1>
-        <p class="lead">Bursa Teknik Üniversitesi'nde bilgisayar mühendisliği 3. sınıf öğrencisiyim. Tarayıcıda çalışan oyunlar ve PHP ile veritabanı kullanan web uygulamaları yapıyorum, STM32 ile gömülü sistemleri de öğreniyorum.</p>
+        <p class="lead">Bursa Teknik Üniversitesi'nde bilgisayar mühendisliği 3. sınıf öğrencisiyim. Python ile graf ve algoritma projeleri, Linux'ta kabuk betikleri, PHP ile web uygulamaları ve tarayıcı oyunları yapıyorum. Siber güvenliğe ve STM32 ile gömülü sistemlere de ilgi duyuyorum.</p>
         <nav class="hero-links" aria-label="Bağlantılar">
             <a href="#projeler">Projeler</a>
             <a href="#iletisim">İletişim</a>
@@ -40,6 +49,39 @@
         <h2 id="projeler-baslik">Projeler</h2>
 
         <article class="project">
+            <a class="project-shot" href="https://eneserkani.github.io/akademik-uzmanlik-agi/">
+                <img src="img/akademik-uzmanlik-agi.jpg" alt="Akademik Uzmanlık Ağı web arayüzünün genel bakış sayfası: akademisyen, üniversite ve alan sayıları ile listeler" width="960" height="720" loading="lazy">
+            </a>
+            <div class="project-body">
+                <p class="meta">Ekip projesi, 3 kişi</p>
+                <h3>Akademik Uzmanlık Ağı</h3>
+                <p>Türkiye'deki 41 üniversitenin bilgisayar mühendisliği bölümlerinden 684 akademisyenin çalışma alanlarını dört farklı graf ile modelleyen bir Python uygulaması. Benzer akademisyenleri, işbirliği yapabilecek üniversiteleri ve danışman adaylarını buluyor.</p>
+                <p>Graf sınıfı ve algoritmalar (BFS ile en kısa yol, bağlantılı bileşenler, Jaccard benzerliği) kütüphane kullanılmadan yazıldı. Tüm çiftleri karşılaştırma ile inverted index yönteminin süreleri ölçüldü. Sonuçlar, sunucu gerektirmeyen ve aramalı bir web arayüzünde sunuluyor.</p>
+                <p class="tech">Python, NetworkX, Matplotlib, JavaScript, HTML, CSS</p>
+                <div class="project-links">
+                    <a class="btn" href="https://eneserkani.github.io/akademik-uzmanlik-agi/">Arayüzü aç</a>
+                    <a class="btn btn-quiet" href="https://github.com/EnesErkani/akademik-uzmanlik-agi">Kaynak kodu</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project">
+            <a class="project-shot" href="https://youtu.be/97tgf8IH7i0">
+                <img src="img/pardus-yedekleme.jpg" alt="Pardus Yedekleme Aracının whiptail ile açılan terminal menüsü" width="960" height="720" loading="lazy">
+            </a>
+            <div class="project-body">
+                <h3>Pardus Yedekleme Aracı</h3>
+                <p>Seçilen dizinlerin <code>tar.gz</code> yedeğini alan, yedekleri listeleyip geri yükleyen, fazla yedekleri silen ve rapor üreten bir Bash aracı. Yedekleme cron ile zamanlanabiliyor, tüm işlemler ve hatalar log dosyasına yazılıyor.</p>
+                <p>Komut satırı, Zenity ile grafik arayüz ve whiptail ile terminal arayüzü olmak üzere üç kipte çalışıyor. Üç kip de aynı fonksiyonları çağırıyor. Betik ShellCheck denetiminden uyarısız geçiyor.</p>
+                <p class="tech">Bash, Linux (Pardus 25), cron, Zenity, whiptail</p>
+                <div class="project-links">
+                    <a class="btn" href="https://youtu.be/97tgf8IH7i0">Tanıtım videosu</a>
+                    <a class="btn btn-quiet" href="https://github.com/EnesErkani/pardus-yedekleme-araci">Kaynak kodu</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project">
             <a class="project-shot" href="https://eneserkani.github.io/Game/">
                 <img src="img/mazeball.jpg" alt="MazeBall oyununun birinci bölümü: lav zemin üzerinde taş yol parçaları" width="960" height="680" loading="lazy">
             </a>
@@ -51,6 +93,38 @@
                 <div class="project-links">
                     <a class="btn" href="https://eneserkani.github.io/Game/">Oyunu oyna</a>
                     <a class="btn btn-quiet" href="https://github.com/EnesErkani/Game">Kaynak kodu</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project">
+            <a class="project-shot" href="https://github.com/EnesErkani/algoritma-analizi">
+                <img src="img/algoritma-analizi.jpg" alt="Sıralı girdide ağaç yüksekliği grafiği: BST yüksekliği eleman sayısıyla birlikte artarken AVL yüksekliği düşük kalıyor" width="960" height="720" loading="lazy">
+            </a>
+            <div class="project-body">
+                <h3>Arama Veri Yapılarının Analizi</h3>
+                <p>Binary search, BST, AVL ağacı ve zincirlemeli hash tablosunu Python ile sıfırdan yazıp 1.000 ile 1.000.000 eleman arasında ekleme ve arama sürelerini ölçtüğüm, sonuçları kuramsal karmaşıklıklarla karşılaştırdığım bir proje.</p>
+                <p>Sıralı girdi deneyinde dengesiz BST'nin yüksekliği 10.000'e çıkıp aramalar 66 saniye sürerken AVL 14 yükseklikte kalıp aynı aramaları 0,25 saniyede bitiriyor. Gerçek veri olarak NYC 311 servis isteklerinden 100.000 anahtar kullanıldı.</p>
+                <p class="tech">Python, Matplotlib</p>
+                <div class="project-links">
+                    <a class="btn" href="https://github.com/EnesErkani/algoritma-analizi">Kaynak kodu ve sonuçlar</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project">
+            <a class="project-shot" href="https://github.com/EnesErkani/juice-shop-security-assessment/blob/main/Juice_Shop_Guvenlik_Raporu.pdf">
+                <img src="img/juice-shop-guvenlik.jpg" alt="Güvenlik raporundan bir sayfa: giriş formunda SQL injection bulgusu ve kanıt ekran görüntüsü" width="960" height="720" loading="lazy">
+            </a>
+            <div class="project-body">
+                <p class="meta">Ekip projesi, 3 kişi</p>
+                <h3>Juice Shop Güvenlik Değerlendirmesi</h3>
+                <p>Güvenlik eğitimi için bilerek açıklı yazılmış OWASP Juice Shop uygulamasını yerel bir laboratuvar ortamında inceleyip raporladığımız bir değerlendirme. STRIDE ile tehdit modeli çıkarıldı, Nmap ile saldırı yüzeyi belirlendi.</p>
+                <p>Giriş formunda SQL injection, gizli dosyalara kimlik doğrulamasız erişim ve başka kullanıcının sepetini görmeyi sağlayan IDOR açığı kanıtlandı. Her bulgu olasılık ve etkiye göre puanlanıp bir iyileştirme önerisiyle eşleştirildi.</p>
+                <p class="tech">Nmap, STRIDE, tarayıcı geliştirici araçları, Python</p>
+                <div class="project-links">
+                    <a class="btn" href="https://github.com/EnesErkani/juice-shop-security-assessment/blob/main/Juice_Shop_Guvenlik_Raporu.pdf">Raporu oku</a>
+                    <a class="btn btn-quiet" href="https://github.com/EnesErkani/juice-shop-security-assessment">Depo</a>
                 </div>
             </div>
         </article>
@@ -71,30 +145,22 @@
             </div>
         </article>
 
-        <article class="project">
-            <a class="project-shot" href="https://eneserkani.github.io/detkon-moda/">
-                <img src="img/detkon-moda.jpg" alt="Detkon Moda web sitesinin ana sayfası" width="960" height="720" loading="lazy">
-            </a>
-            <div class="project-body">
-                <h3>Detkon Moda</h3>
-                <p>Konya Çumra'daki Detkon Moda giyim mağazası için yaptığım ilk web sitesi. Erkek, kadın ve çocuk ürünleri için ayrı sayfalar ve mağaza bilgileri içeriyor.</p>
-                <p class="tech">HTML, CSS</p>
-                <div class="project-links">
-                    <a class="btn" href="https://eneserkani.github.io/detkon-moda/">Siteyi aç</a>
-                    <a class="btn btn-quiet" href="https://github.com/EnesErkani/detkon-moda">Kaynak kodu</a>
-                </div>
-            </div>
-        </article>
+        <div class="other">
+            <h3 class="other-title">Diğer</h3>
+            <p><a href="https://eneserkani.github.io/detkon-moda/">Detkon Moda</a>: Konya Çumra'daki bir giyim mağazası için HTML ve CSS ile yaptığım ilk web sitesi. <a class="quiet-link" href="https://github.com/EnesErkani/detkon-moda">Kaynak kodu</a></p>
+        </div>
     </section>
 
     <section class="skills" aria-labelledby="beceriler-baslik">
         <h2 id="beceriler-baslik">Kullandığım teknolojiler</h2>
         <dl>
-            <div><dt>Projelerde kullandıklarım</dt><dd>JavaScript, PHP, SQL, HTML, CSS</dd></div>
-            <div><dt>Temel düzeyde</dt><dd>C, Java, Python</dd></div>
-            <div><dt>Gömülü sistemler</dt><dd>STM32 (temel düzeyde)</dd></div>
+            <div><dt>Projelerde kullandıklarım</dt><dd>Python, JavaScript, PHP, Bash, SQL, HTML, CSS</dd></div>
+            <div><dt>Temel düzeyde</dt><dd>C, Java, STM32 ile gömülü sistemler</dd></div>
+            <div><dt>Kütüphaneler</dt><dd>NetworkX, Matplotlib, Bootstrap</dd></div>
+            <div><dt>Linux</dt><dd>Pardus, kabuk programlama, cron, ShellCheck</dd></div>
+            <div><dt>Güvenlik</dt><dd>Nmap, STRIDE tehdit modeli, OWASP açıkları</dd></div>
             <div><dt>Veritabanı</dt><dd>MySQL, PDO</dd></div>
-            <div><dt>Araçlar</dt><dd>Git ve GitHub, Bootstrap, XAMPP</dd></div>
+            <div><dt>Araçlar</dt><dd>Git ve GitHub, XAMPP</dd></div>
             <div><dt>Yabancı dil</dt><dd>İngilizce (B1)</dd></div>
         </dl>
     </section>
