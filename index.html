@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Enes Erkani</title>
-    <meta name="description" content="Enes Erkani - Bursa Teknik Üniversitesi bilgisayar mühendisliği 3. sınıf öğrencisi. Python ile graf ve algoritma projeleri, Linux kabuk programlama, web uygulamaları, tarayıcı oyunları ve siber güvenlik.">
+    <meta name="description" content="Enes Erkani - Bursa Teknik Üniversitesi bilgisayar mühendisliği 3. sınıf öğrencisi. Python ile graf ve algoritma projeleri, Linux kabuk programlama, veri tabanı tasarımı, web uygulamaları, tarayıcı oyunları ve siber güvenlik.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://eneserkani.github.io/">
     <meta property="og:title" content="Enes Erkani">
-    <meta property="og:description" content="Bilgisayar mühendisliği öğrencisi. Projelerim: graf tabanlı akademik ağ, Linux yedekleme aracı, algoritma analizi, güvenlik değerlendirmesi, tarayıcı oyunu ve web uygulamaları.">
+    <meta property="og:description" content="Bilgisayar mühendisliği öğrencisi. Projelerim: graf tabanlı akademik ağ, Hamming kodu simülatörü, Linux yedekleme aracı, algoritma analizi, veri tabanı tasarımı, güvenlik değerlendirmesi ve tarayıcı oyunu.">
     <meta property="og:image" content="https://eneserkani.github.io/img/og.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
 <header class="hero">
     <div class="hero-text">
         <h1>Enes Erkani</h1>
-        <p class="lead">Bursa Teknik Üniversitesi'nde bilgisayar mühendisliği 3. sınıf öğrencisiyim. Python ile graf ve algoritma projeleri, Linux'ta kabuk betikleri, PHP ile web uygulamaları ve tarayıcı oyunları yapıyorum. Siber güvenliğe ve STM32 ile gömülü sistemlere de ilgi duyuyorum.</p>
+        <p class="lead">Bursa Teknik Üniversitesi'nde bilgisayar mühendisliği 3. sınıf öğrencisiyim. Python ile graf ve algoritma projeleri, Linux'ta kabuk betikleri, veri tabanı tasarımları, PHP ile web uygulamaları ve tarayıcı oyunları yapıyorum. Siber güvenliğe ve STM32 ile gömülü sistemlere de ilgi duyuyorum.</p>
         <nav class="hero-links" aria-label="Bağlantılar">
             <a href="#projeler">Projeler</a>
             <a href="#iletisim">İletişim</a>
@@ -61,6 +61,22 @@
                 <div class="project-links">
                     <a class="btn" href="https://eneserkani.github.io/akademik-uzmanlik-agi/">Arayüzü aç</a>
                     <a class="btn btn-quiet" href="https://github.com/EnesErkani/akademik-uzmanlik-agi">Kaynak kodu</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project">
+            <a class="project-shot" href="https://eneserkani.github.io/hamming-kodu-simulatoru/">
+                <img src="img/hamming-simulatoru.jpg" alt="Hamming kodu simülatörü: 7. biti bozulmuş bir kod kelimesi ve hatanın bulunup düzeltildiğini gösteren uyarı" width="960" height="720" loading="lazy">
+            </a>
+            <div class="project-body">
+                <h3>Hamming Kodu Simülatörü</h3>
+                <p>8, 16 ve 32 bitlik veriyi Hamming koduyla kodlayıp belleğe yazan bir tarayıcı simülatörü. Bitlere tıklayarak yapay hata eklenebiliyor, sendrom kelimesinden hatalı bit bulunup düzeltiliyor.</p>
+                <p>Klasik Hamming kodu iki bit bozulduğunda yanlış biti düzeltir. Genel parite biti ekleyerek çift bit hatalarını tespit eden SEC-DED desteği ekledim ve olası tüm tek ve çift bit hatalarını (22.480 durum) otomatik olarak test ettim.</p>
+                <p class="tech">JavaScript, HTML, CSS</p>
+                <div class="project-links">
+                    <a class="btn" href="https://eneserkani.github.io/hamming-kodu-simulatoru/">Simülatörü aç</a>
+                    <a class="btn btn-quiet" href="https://github.com/EnesErkani/hamming-kodu-simulatoru">Kaynak kodu</a>
                 </div>
             </div>
         </article>
@@ -113,6 +129,22 @@
         </article>
 
         <article class="project">
+            <a class="project-shot" href="https://github.com/EnesErkani/futbol-ligi-veritabani">
+                <img src="img/futbol-veritabani.jpg" alt="Futbol ligi veri tabanının EER diyagramı: lig, stadyum, hafta, takım, oyuncu ve maç tabloları ile aralarındaki ilişkiler" width="960" height="720" loading="lazy">
+            </a>
+            <div class="project-body">
+                <p class="meta">Ekip projesi, 2 kişi</p>
+                <h3>Futbol Ligi Veri Tabanı</h3>
+                <p>Takımları, oyuncuları, maç sonuçlarını, oyuncuların maç bazlı istatistiklerini ve haftalık puan durumunu tutan, 3. Normal Form'a uygun 8 tablolu bir MySQL veri tabanı. Chen ve kazayağı diyagramlarıyla tasarlandı.</p>
+                <p>Geçmiş maç kayıtları olan bir takım silinemiyor (ON DELETE RESTRICT). Puan durumunu doğrudan maç skorlarından hesaplayan bir view, skorlarla oyuncu gollerinin tutarlılığını kontrol eden sorgular ve maç sonucunu tek transaction'da giren bir betik yazdım.</p>
+                <p class="tech">MySQL, SQL, MySQL Workbench</p>
+                <div class="project-links">
+                    <a class="btn" href="https://github.com/EnesErkani/futbol-ligi-veritabani">Kaynak kodu ve diyagramlar</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project">
             <a class="project-shot" href="https://github.com/EnesErkani/juice-shop-security-assessment/blob/main/Juice_Shop_Guvenlik_Raporu.pdf">
                 <img src="img/juice-shop-guvenlik.jpg" alt="Güvenlik raporundan bir sayfa: giriş formunda SQL injection bulgusu ve kanıt ekran görüntüsü" width="960" height="720" loading="lazy">
             </a>
@@ -147,20 +179,24 @@
 
         <div class="other">
             <h3 class="other-title">Diğer</h3>
-            <p><a href="https://eneserkani.github.io/detkon-moda/">Detkon Moda</a>: Konya Çumra'daki bir giyim mağazası için HTML ve CSS ile yaptığım ilk web sitesi. <a class="quiet-link" href="https://github.com/EnesErkani/detkon-moda">Kaynak kodu</a></p>
+            <ul class="other-list">
+                <li><a href="https://github.com/EnesErkani/lojistik-simulasyonu">Lojistik Simülasyonu</a>: Kamyon, motor ve drone filosuyla paket teslimatı. Java'da soyut sınıf, kalıtım, polimorfizm ve özel exception kullanımı.</li>
+                <li><a href="https://github.com/EnesErkani/ozan-konsol-rpg">Ozan</a>: C ile yazılmış metin tabanlı bir RPG. 1. sınıfta iki kişilik ekiple yaptığımız ilk büyük proje.</li>
+                <li><a href="https://eneserkani.github.io/detkon-moda/">Detkon Moda</a>: Konya Çumra'daki bir giyim mağazası için HTML ve CSS ile yaptığım ilk web sitesi.</li>
+            </ul>
         </div>
     </section>
 
     <section class="skills" aria-labelledby="beceriler-baslik">
         <h2 id="beceriler-baslik">Kullandığım teknolojiler</h2>
         <dl>
-            <div><dt>Projelerde kullandıklarım</dt><dd>Python, JavaScript, PHP, Bash, SQL, HTML, CSS</dd></div>
-            <div><dt>Temel düzeyde</dt><dd>C, Java, STM32 ile gömülü sistemler</dd></div>
+            <div><dt>Projelerde kullandıklarım</dt><dd>Python, Java, JavaScript, PHP, Bash, SQL, HTML, CSS</dd></div>
+            <div><dt>Temel düzeyde</dt><dd>C, STM32 ile gömülü sistemler</dd></div>
             <div><dt>Kütüphaneler</dt><dd>NetworkX, Matplotlib, Bootstrap</dd></div>
             <div><dt>Linux</dt><dd>Pardus, kabuk programlama, cron, ShellCheck</dd></div>
             <div><dt>Güvenlik</dt><dd>Nmap, STRIDE tehdit modeli, OWASP açıkları</dd></div>
-            <div><dt>Veritabanı</dt><dd>MySQL, PDO</dd></div>
-            <div><dt>Araçlar</dt><dd>Git ve GitHub, XAMPP</dd></div>
+            <div><dt>Veritabanı</dt><dd>MySQL, şema tasarımı ve normalizasyon, transaction, PDO</dd></div>
+            <div><dt>Araçlar</dt><dd>Git ve GitHub, MySQL Workbench, XAMPP</dd></div>
             <div><dt>Yabancı dil</dt><dd>İngilizce (B1)</dd></div>
         </dl>
     </section>
